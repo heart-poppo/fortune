@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おみくじゲーム</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            text-align: center;
+            background-color: #f7f7f7;
+            padding-top: 50px;
+        }
+        .container {
+            background-color: white;
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #ff6b81;
+        }
+        #result {
+            font-size: 32px;
+            font-weight: bold;
+            color: #e43f5a;
+            margin-top: 30px;
+            min-height: 45px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>運試しおみくじ</h1>
+        <p>ボタンを押して今日の運勢を占おう！</p>
+        <button id="fortune-btn">おみくじを引く</button>
+        <div id="result"></div>
+    </div>
+
+    <!-- JavaScriptファイルを読み込む -->
+    <script src="script.js"></script>
+</body>
+</html>
